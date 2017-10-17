@@ -1,2 +1,2 @@
 Welcome to the SAM wiki!
-[docs](../docs/index.md)
+[docs](https://github.com/fishfollower/SAM/blob/master/docs/index.md)
