@@ -1,2 +1,3 @@
-Welcome to the SAM wiki!
-[docs](https://github.com/fishfollower/SAM/blob/master/docs/index.md)
+[Example](https://github.com/fishfollower/SAM/blob/master/README.md)
+
+[Function documentation](https://github.com/fishfollower/SAM/blob/master/docs/index.md)
